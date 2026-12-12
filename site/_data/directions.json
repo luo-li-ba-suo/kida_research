@@ -14,11 +14,11 @@
     "keywords": "过程奖励 · 偏好学习 · 评价器"
   },
   {
-    "slug": "social-intelligence",
-    "title": "Social Intelligence",
-    "question": "智能体如何理解他人，并与他人协作？",
-    "text": "这里将记录社会推理、协作与多智能体交互的阅读笔记。",
-    "keywords": "社会推理 · 协作 · 多智能体"
+    "slug": "rlhf",
+    "title": "RLHF",
+    "question": "如何发现、表达并持续对齐人的高质量偏好？",
+    "text": "记录主观场景的评价体系、偏好数据、奖励设计与强化学习优化。",
+    "keywords": "偏好发现 · 评价与奖励 · 持续对齐"
   },
   {
     "slug": "game-agent",

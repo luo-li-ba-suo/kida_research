@@ -1,0 +1,8 @@
+---
+layout: page
+title: RLHF
+permalink: /directions/rlhf/
+---
+<div class="page-heading"><p class="eyebrow">RESEARCH DIRECTION</p><h1>RLHF</h1><p class="lead">如何发现、表达并持续对齐人的高质量偏好？</p><p>记录主观场景的评价体系、偏好数据、奖励设计与强化学习优化。</p></div>
+{% assign selected = site.data.notes | where_exp: 'note', "note.directions contains 'rlhf'" %}
+{% if selected.size > 0 %}{% include note-list.html notes=selected %}{% else %}<div class="empty-state"><h2>留一页给下一个问题。</h2><p>这个方向的第一篇笔记正在酝酿。已有的研究可以从<a href="/archive/">全部文章</a>继续阅读。</p></div>{% endif %}
